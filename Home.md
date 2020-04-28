@@ -2,8 +2,6 @@ Welcome to the browserify-livescript wiki!
 
 Check out this package on [npm](https://www.npmjs.com/package/browserify-livescript) and on [github](https://github.com/coachshea/browserify-livescript).
 
-# [trial](https://coachshea.github.io)
-
 # browserify-livescript
 
 browserify-livescript is an npm module that allows
